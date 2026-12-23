@@ -8,7 +8,7 @@ void parse_line(const char * line) {
 
     char curr;
     size_t cursor = 0;
-    while(curr != '\n' || curr != '\0') {
+    while(curr != '\n') {
         curr = line[cursor];
         if (curr == ',') printf(" | ");
         else putchar(curr);
@@ -21,7 +21,7 @@ int main(void) {
     char line[1024];
     while (fgets(line, sizeof line, stdin)) {
         if (line[0] == '\n' || line[0] == 0) continue;
-        printf("TODO\n");
+        // printf("TODO\n");
         parse_line(line);
     }
     return 0;
